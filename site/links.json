@@ -1,0 +1,29 @@
+[
+  {
+    "icon": "kakao",
+    "label": "GCK 오픈톡방",
+    "detail": "누구나 참여가능",
+    "url": "https://open.kakao.com/o/gWOB2YFg"
+  },
+  {
+    "icon": "instagram",
+    "label": "GCK 인스타그램",
+    "detail": "gymkhana.club.korea",
+    "url": "https://www.instagram.com/gymkhana.club.korea/"
+  },
+  {
+    "icon": "naver-cafe",
+    "label": "GCK 네이버카페",
+    "url": "https://cafe.naver.com/kpgda"
+  },
+  {
+    "icon": "globe",
+    "label": "GCK 홈페이지",
+    "url": "https://www.gck.or.kr"
+  },
+  {
+    "icon": "lab",
+    "label": "GCK 짐카나랩",
+    "url": "https://lab.gck.or.kr"
+  }
+]
