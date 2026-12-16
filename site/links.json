@@ -6,6 +6,12 @@
     "url": "https://open.kakao.com/o/gWOB2YFg"
   },
   {
+    "icon": "kakao",
+    "label": "GCK 오픈톡방",
+    "detail": "공지방",
+    "url": "https://open.kakao.com/o/gBXFzXEh"
+  },
+  {
     "icon": "instagram",
     "label": "GCK 인스타그램",
     "detail": "gymkhana.club.korea",
@@ -15,11 +21,6 @@
     "icon": "naver-cafe",
     "label": "GCK 네이버카페",
     "url": "https://cafe.naver.com/kpgda"
-  },
-  {
-    "icon": "globe",
-    "label": "GCK 홈페이지",
-    "url": "https://www.gck.or.kr"
   },
   {
     "icon": "lab",
